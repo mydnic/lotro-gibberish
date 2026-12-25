@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', 'ConfigurationController@index')->name('home');
+Route::get('/sitemap.xml', 'SitemapController@index')->name('sitemap');
 Route::get('/creators', 'CreatorController@index')->name('creators.index');
 Route::get('/creators/{user:username}', 'CreatorController@show')->name('creators.show');
 
